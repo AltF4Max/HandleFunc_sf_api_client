@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"log"
-	"myproject2/internal/handlers/salesforce"
+	"HandleFunc_sf_api_client/internal/handlers/salesforce"
 	"net/http"
 
 	my_api_client "github.com/AltF4Max/sf_api_client"
@@ -80,3 +80,4 @@ func homeHandler(w http.ResponseWriter, r *http.Request) {
 	</html>
 	`)
 }
+
